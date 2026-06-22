@@ -1,7 +1,7 @@
 import prisma from "../../config/client.js";
 import type { CreatePqrData, RatePqrData } from "../../interfaces/pqrs/pqr.interface.js";
 import { PqrPriority, PqrStatus, Role } from "@prisma/client";
-import { buildPqrAttachmentData } from "../storage.service.js";
+import { buildPqrAttachmentData } from "./pqrAttachment.service.js";
 import {
   notifyAdminsAndAgentsAboutNewPqrService,
   notifyAdminsAboutTakenPqrService,

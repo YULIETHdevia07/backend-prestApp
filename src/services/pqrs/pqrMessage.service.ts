@@ -4,7 +4,7 @@ import type {
     CreatePqrMessageData,
     CreatePqrMessageWithAttachmentData,
 } from "../../interfaces/pqrs/pqrMessage.interface.js";
-import { buildPqrAttachmentData } from "../storage.service.js";
+import { buildPqrAttachmentData } from "./pqrAttachment.service.js";
 
 // Valida si el usuario puede interactuar con la PQR.
 const validatePqrAccess = async (
